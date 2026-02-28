@@ -1,0 +1,19 @@
+# Core dependencies
+python-docx>=0.8.11
+python-pptx>=0.6.21
+tqdm>=4.65.0
+
+# PDF extraction (choose at least one)
+docling>=2.0.0          # Best quality, OCR support, tables
+pdfplumber>=0.10.0      # Lightweight, good table extraction
+pymupdf>=1.23.0         # Fast, good base for OCR
+
+# OCR support (optional)
+pytesseract>=0.3.10
+pdf2image>=1.16.0
+pillow>=10.0.0
+
+# Development
+pytest>=7.0.0
+black>=23.0.0
+mypy>=1.0.0
